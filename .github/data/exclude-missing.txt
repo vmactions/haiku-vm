@@ -16,3 +16,7 @@
             arch: loongarch64
           - release: "r1beta6"
             arch: armv7
+          - release: "r1beta6"
+            arch: powerpc
+          - release: "r1beta6"
+            arch: alpha
